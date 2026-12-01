@@ -1,0 +1,6 @@
+def create(data: ..., cursor=None) -> dict:
+    ...
+
+def get_by_name(name: str, cursor=None) -> dict | None:
+    ...
+
